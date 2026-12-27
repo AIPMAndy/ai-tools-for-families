@@ -1,6 +1,8 @@
 # 小学生用什么 AI 好？家长先做六道测试题
 
-[Andy](https://github.com/AIPMAndy) · [星觉教育 AwakeEDU](https://game.a6no1.cn/kids/)　·　家庭 AI 小研究 05　·　[四页打印版](family.pdf)
+[Andy](https://github.com/AIPMAndy) · [星觉教育官网 · AwakeEDU](https://kid.a6no1.cn/)　·　家庭 AI 小研究 05　·　[四页打印版](family.pdf)
+
+[在星觉教育在线阅读本篇](https://kid.a6no1.cn/guides/ai-tools-for-families/) · [全部 7 篇家长教程](https://kid.a6no1.cn/guides/)
 
 **先拿同一套虚构题给候选工具试一遍。** 你想要的是帮忙出题、让孩子多想一步，还是把一段话改成孩子能读懂的长度？先选最看重的两件事，再看它们反复做得怎么样。
 
